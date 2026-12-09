@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panfolio Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    line-height: 1.65;
+    color: #1f2430;
+    background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e8ee; background: #14161a; }
+    a { color: #7cb3ff; }
+    .effective { color: #9aa2b1; }
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.25rem; margin: 2.25rem 0 0.5rem; }
+  p, li { margin: 0.5rem 0; }
+  ul { padding-left: 1.4rem; }
+  a { color: #0b63ce; }
+  .effective { color: #6a7180; margin-top: 0; }
+  footer { margin-top: 3rem; font-size: 0.875rem; color: #6a7180; }
+</style>
+</head>
+<body>
+<h1>Panfolio Privacy Policy</h1>
+<p class="effective">Effective date: December 9, 2026</p>
+
+<p>Panfolio (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) is a local-first recipe manager published by the Panfolio developer. This policy explains what information the app handles, why, and the choices available to you. Contact: <a href="https://github.com/arbouch">https://github.com/arbouch</a>.</p>
+
+<h2>Summary</h2>
+<ul>
+  <li>Your recipes, cookbooks, grocery lists, meal plans, weight entries, water logs, and health goals are stored on your device. We do not operate an account system or a recipe cloud.</li>
+  <li>The app does not require an account and does not include analytics, crash-reporting, or advertising SDKs other than Google AdMob on Android and iOS.</li>
+  <li>Imports fetch the page or post you choose. If the app is built with a self-hosted scraper, that URL is sent to the scraper endpoint configured by the app operator.</li>
+  <li>On Android and iOS, ads are provided by Google AdMob. You can manage ad personalisation in the app&rsquo;s Settings and in your device settings.</li>
+  <li>Health and nutrition features are estimates for general wellness. They are not medical advice.</li>
+</ul>
+
+<h2>Information stored on your device</h2>
+<p>The app stores the content you create or import, including recipe text, photos you select, cookbooks, grocery lists, meal plans, weight entries, water logs, and health goals. This content is kept in local app storage using SQLite on mobile/desktop and browser storage on the web. It is not uploaded to us.</p>
+<p>Backups are created only when you export them. The exported file contains your recipes, grocery lists, meal plans, cookbooks, and health data in plaintext JSONL. You choose where to save or share it. Protect that file accordingly.</p>
+
+<h2>Imports</h2>
+<p>When you import from a URL, social post, photo, or voice note:</p>
+<ul>
+  <li>The app may request the page directly from the website you chose. That website receives your request and may see your IP address and request headers under its own privacy policy.</li>
+  <li>If the build is configured with a self-hosted Scrapling service, the recipe URL and request are sent to that endpoint so it can fetch the page. The endpoint is operated by the app publisher or deployer, not by a Panfolio account service.</li>
+  <li>Social imports may use public metadata and public oEmbed endpoints from the relevant platform.</li>
+  <li>Photo text recognition uses the on-device OCR capability where available. Selected photos are processed to extract recipe text; they are not uploaded to us.</li>
+  <li>Voice input uses the operating system&rsquo;s speech-recognition service. Depending on your device and settings, that service may process audio on device or through the platform provider. The confirmed recipe text is stored locally.</li>
+</ul>
+<p>Imported content is saved only after you review and confirm it.</p>
+
+<h2>Advertising</h2>
+<p>On Android and iOS, the app shows a limited number of banner and interstitial ads through Google AdMob. Google and its partners may collect or receive device identifiers, advertising identifiers, approximate location derived from network information, and ad interaction data to provide, measure, and improve ads. This may involve tracking across apps or websites as defined by Apple.</p>
+<ul>
+  <li>Where required, a Google-certified consent message is shown before ads are requested, and you can change your choices from Settings.</li>
+  <li>On iOS, the app asks for App Tracking Transparency permission before using tracking identifiers. If you decline, ads are requested without tracking permission.</li>
+  <li>Ads are not shown during onboarding, imports, health and goal screens, settings, cooking mode, dialogs, or error states.</li>
+  <li>Ads are disabled on the web and desktop builds.</li>
+</ul>
+<p>Google&rsquo;s handling of ad data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google&rsquo;s <a href="https://policies.google.com/technologies/ads">advertising technologies page</a>.</p>
+
+<h2>Information we do not collect</h2>
+<p>We do not collect or maintain on our own servers:</p>
+<ul>
+  <li>Your name, email address, phone number, or postal address.</li>
+  <li>Account credentials, contacts, precise location, health records, or payment information.</li>
+  <li>Recipes, photos, grocery lists, meal plans, or backups.</li>
+  <li>Analytics events, crash logs, or advertising identifiers.</li>
+</ul>
+<p>We do not sell personal information.</p>
+
+<h2>Sharing</h2>
+<p>We share information only in these limited cases:</p>
+<ul>
+  <li>With Google AdMob and its partners for advertising, as described above.</li>
+  <li>With the website or self-hosted scraper you direct the app to contact during an import.</li>
+  <li>With your chosen destination when you share, export, or open a retailer link.</li>
+  <li>When required by law or to protect rights and safety.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
+<p>Local content remains until you delete it in the app, clear the app&rsquo;s storage, or uninstall the app. Uninstalling removes local app data, subject to operating-system backup behaviour. Because we do not hold an account or a server copy, there is no server-side account deletion process. If you believe we hold personal information about you, contact us at <a href="https://github.com/arbouch">https://github.com/arbouch</a>.</p>
+<p>You can delete individual recipes, cookbooks, grocery lists, and weight entries in the app. You can replace all local data by importing a backup. Backups you exported remain wherever you saved them until you delete them.</p>
+
+<h2>Security</h2>
+<p>Imports and ad requests use HTTPS. Local data is protected by your device&rsquo;s app sandbox. Backups are not encrypted by the app, so store exported files securely. No method of transmission or storage is completely secure.</p>
+
+<h2>Children</h2>
+<p>Panfolio is not directed to children under 13 and does not knowingly collect personal information from children. Ads are not configured as child-directed. If you believe a child has provided personal information to us, contact us at <a href="https://github.com/arbouch">https://github.com/arbouch</a>.</p>
+
+<h2>Health disclaimer</h2>
+<p>Nutrition estimates, calorie targets, macro targets, weight trends, and water goals are for general wellness and educational purposes only. They are not medical advice, diagnosis, or treatment. Consult a qualified health professional before making dietary or health decisions. Do not use the app as a substitute for professional care.</p>
+
+<h2>Your privacy rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, delete, or restrict processing of personal information, and to object to targeted advertising. Because the app does not maintain an account or server-side personal data store, most requests are fulfilled by managing or deleting data on your device and by changing ad-personalisation choices. For other requests, contact us at <a href="https://github.com/arbouch">https://github.com/arbouch</a>. You can also use the privacy choices in Settings and your platform&rsquo;s ad settings.</p>
+
+<h2>International transfers</h2>
+<p>Advertising data may be processed by Google in countries outside your own under Google&rsquo;s safeguards. Local app content is not transferred by us.</p>
+
+<h2>Changes</h2>
+<p>We may update this policy as the app changes. The effective date will be updated and the new policy will be made available at <a href="https://arbouch.github.io/panfolio-privacy/">https://arbouch.github.io/panfolio-privacy/</a>.</p>
+
+<footer>Panfolio &middot; <a href="https://arbouch.github.io/panfolio-privacy/">https://arbouch.github.io/panfolio-privacy/</a></footer>
+</body>
+</html>
