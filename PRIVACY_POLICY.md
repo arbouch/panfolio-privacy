@@ -2,7 +2,7 @@
 
 Effective date: December 9, 2026
 
-Panfolio ("the app", "we", "us") is a local-first recipe manager published by the Panfolio developer. This policy explains what information the app handles, why, and the choices available to you. Contact: https://github.com/arbouch.
+Panfolio ("the app", "we", "us") is a local-first recipe manager published by the Panfolio developer. This policy explains what information the app handles, why, and the choices available to you. Contact: mohamedarbi458@gmail.com.
 
 ## Summary
 
@@ -63,7 +63,7 @@ We share information only in these limited cases:
 
 ## Retention and deletion
 
-Local content remains until you delete it in the app, clear the app's storage, or uninstall the app. Uninstalling removes local app data, subject to operating-system backup behaviour. Because we do not hold an account or a server copy, there is no server-side account deletion process. If you believe we hold personal information about you, contact us at https://github.com/arbouch.
+Local content remains until you delete it in the app, clear the app's storage, or uninstall the app. Uninstalling removes local app data, subject to operating-system backup behaviour. Because we do not hold an account or a server copy, there is no server-side account deletion process. If you believe we hold personal information about you, contact us at mohamedarbi458@gmail.com.
 
 You can delete individual recipes, cookbooks, grocery lists, and weight entries in the app. You can replace all local data by importing a backup. Backups you exported remain wherever you saved them until you delete them.
 
@@ -73,7 +73,7 @@ Imports and ad requests use HTTPS. Local data is protected by your device's app 
 
 ## Children
 
-Panfolio is not directed to children under 13 and does not knowingly collect personal information from children. Ads are not configured as child-directed. If you believe a child has provided personal information to us, contact us at https://github.com/arbouch.
+Panfolio is not directed to children under 13 and does not knowingly collect personal information from children. Ads are not configured as child-directed. If you believe a child has provided personal information to us, contact us at mohamedarbi458@gmail.com.
 
 ## Health disclaimer
 
@@ -81,7 +81,7 @@ Nutrition estimates, calorie targets, macro targets, weight trends, and water go
 
 ## Your privacy rights
 
-Depending on where you live, you may have rights to access, correct, delete, or restrict processing of personal information, and to object to targeted advertising. Because the app does not maintain an account or server-side personal data store, most requests are fulfilled by managing or deleting data on your device and by changing ad-personalisation choices. For other requests, contact us at https://github.com/arbouch. You can also use the privacy choices in Settings and your platform's ad settings.
+Depending on where you live, you may have rights to access, correct, delete, or restrict processing of personal information, and to object to targeted advertising. Because the app does not maintain an account or server-side personal data store, most requests are fulfilled by managing or deleting data on your device and by changing ad-personalisation choices. For other requests, contact us at mohamedarbi458@gmail.com. You can also use the privacy choices in Settings and your platform's ad settings.
 
 ## International transfers
 
